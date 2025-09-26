@@ -1,0 +1,14 @@
+#root {
+  display: flex;
+  margin: 0 ;
+  padding: 0;
+  flex-direction: column;
+}
+
+.contenedor {
+    width: 950px;
+    background-color: #eaeaea;
+    margin: 24px;
+    display: inline-block;
+    padding: 20px;
+}
